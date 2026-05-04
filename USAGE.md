@@ -1,4 +1,5 @@
-# Guia de Uso - Tools Orbitan
+# Guia de Uso — Tools Orbitan
+> Desenvolvido pela **Noctus Group**
 
 ## Sumario
 
