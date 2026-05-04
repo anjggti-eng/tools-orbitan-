@@ -1,0 +1,23 @@
+{
+  "name": "tools-orbitan-backend",
+  "version": "4.0.0",
+  "description": "Tools Orbitan - Plataforma Inteligente de Marketing",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "dev:clean": "lsof -ti:3001 | xargs kill -9 2>/dev/null; node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node src/index.js & sleep 3 && curl -f http://localhost:3001/health && kill %1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "ws": "^8.16.0",
+    "better-sqlite3": "^9.4.3",
+    "axios": "^1.6.7",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

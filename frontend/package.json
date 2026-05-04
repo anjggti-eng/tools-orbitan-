@@ -1,0 +1,24 @@
+{
+  "name": "tools-orbitan-frontend",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Tools Orbitan - Plataforma Inteligente de Marketing",
+  "scripts": {
+    "dev": "vite --host",
+    "dev:clean": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.55",
+    "@types/react-dom": "^18.2.19",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.1.0"
+  }
+}
